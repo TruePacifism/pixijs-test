@@ -1,0 +1,20 @@
+{
+  "name": "pixi-oop-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@pixi/graphics-extras": "^7.4.3",
+    "@pixi/utils": "^7.4.3",
+    "pixi.js": "^8.12.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
